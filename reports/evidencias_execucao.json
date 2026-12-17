@@ -1,0 +1,36 @@
+{
+  "data_execucao": "2026-12-12T01:15:39",
+  "executado_no_colab": false,
+  "sha256_planilha_antes": "728d98e698b1059ebc35f40e8c4be3b1996bb9128089adbd1909278b415f8b41",
+  "sha256_planilha_depois": "728d98e698b1059ebc35f40e8c4be3b1996bb9128089adbd1909278b415f8b41",
+  "planilha_inalterada": true,
+  "pedidos_total": 10000,
+  "pedidos_treino": 6642,
+  "pedidos_teste": 3358,
+  "algoritmo_escolhido": "Árvore de decisão (prof. 4)",
+  "metricas_teste": {
+    "AUC": 0.5690969714685282,
+    "AUC_IC95_inf": 0.548786651397305,
+    "AUC_IC95_sup": 0.5920062856066692,
+    "PR_AUC": 0.21510286275957852,
+    "Brier": 0.119099055395444,
+    "ECE": 0.020198203913561613,
+    "Lift_top20": 1.5834190672153634,
+    "prevalencia_prevista": 0.1536820017929177,
+    "prevalencia_observada": 0.14472900536033353
+  },
+  "limiar_alto_risco": 0.16224188790560473,
+  "desempenho_operacional_teste": {
+    "pedidos_sinalizados": 591,
+    "parcela_sinalizada": 0.1759976176295414,
+    "precisao": 0.23857868020304568,
+    "revocacao": 0.29012345679012347
+  },
+  "diferenca_maxima_modelo_recarregado": 0.0,
+  "auc_recalculado_a_partir_do_arquivo_novo": 0.5690969714685282,
+  "terminal_igual_ao_notebook_teste": true,
+  "terminal_igual_ao_notebook_demo": true,
+  "script_de_uso_sem_treino": true,
+  "tempo_terminal_teste_s": 0.88,
+  "pedidos_demo_com_problema": 2
+}
