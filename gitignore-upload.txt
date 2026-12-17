@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+data/raw/*
+*.joblib
+*.xlsx
+saida.csv
+.pytest_cache/
+*.env
+.DS_Store
+desktop.ini
+~$*
+*.tmp
+modelo/*.joblib
+modelo/*.pkl
