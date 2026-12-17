@@ -1,4 +1,6 @@
 # Previsão de falta de produto em pedidos
+[![CI](https://github.com/Maujor71/previsao-falta-produto/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/previsao-falta-produto/actions/workflows/ci.yml)
+
 
 Pipeline de classificação que estima, antes da entrega, a probabilidade de um pedido ter pelo menos um item faltante — para priorizar conferência onde o risco é maior. **Resultado com o limite junto:** árvore de decisão de profundidade 4 com AUC de teste **0,569 (IC95 0,549–0,592)**. É sinal fraco; o valor do trabalho está no desenho — validação temporal, escolha de algoritmo declarada antes do teste, comparação com linha de base e entrega reproduzível — não em poder preditivo alto.
 
