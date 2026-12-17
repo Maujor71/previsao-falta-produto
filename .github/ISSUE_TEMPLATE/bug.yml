@@ -1,0 +1,17 @@
+name: Relatar problema
+description: Algo não roda ou o resultado não confere com a documentação
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Comando executado, saída obtida e saída esperada.
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Sistema operacional e versão do Python.

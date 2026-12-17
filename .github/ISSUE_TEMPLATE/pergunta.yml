@@ -1,0 +1,12 @@
+name: Pergunta
+description: Dúvida sobre método, métricas ou reprodução
+title: "[pergunta] "
+labels: [question]
+body:
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Sua pergunta
+      description: Se for sobre um número, cite a tabela ou seção do README.
+    validations:
+      required: true
