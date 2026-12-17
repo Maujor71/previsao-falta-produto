@@ -1,0 +1,11 @@
+pedido_ref,date,delivery_hour,region,order_amount
+DEMO-01,2023-10-03 00:00:00,07:30:00,Altamonte Springs,$56.40
+DEMO-02,2023-10-03 00:00:00,13:10:00,Apopka,$487.90
+DEMO-03,2023-10-03 00:00:00,19:45:00,Clermont,"$1,120.00"
+DEMO-04,2023-10-03 00:00:00,22:05:00,Altamonte Springs,$23.10
+DEMO-05,2023-10-03 00:00:00,09:00:00,Apopka,$510.00
+DEMO-06,2023-10-03 00:00:00,16:20:00,Clermont,$88.75
+DEMO-07,2023-10-03 00:00:00,20:15:00,Altamonte Springs,$430.00
+DEMO-08,2023-10-03 00:00:00,11:00:00,Apopka,$9.99
+DEMO-09,2023-10-03 00:00:00,14:00:00,Cidade fora da base,$300.00
+DEMO-10,2023-10-03 00:00:00,18:00:00,Clermont,valor indisponível
