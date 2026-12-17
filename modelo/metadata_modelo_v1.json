@@ -1,0 +1,83 @@
+{
+  "versao_modelo": "1.0",
+  "algoritmo_escolhido": "Árvore de decisão (prof. 4)",
+  "estrutura": "Pipeline: ColumnTransformer [OneHotEncoder(regiao, turno, dia_semana); StandardScaler(log_valor)] -> DecisionTreeClassifier",
+  "parametros": {
+    "max_depth": 4,
+    "min_samples_leaf": 100,
+    "random_state": 42
+  },
+  "alvo": "pedido com pelo menos um item faltante (items_missing > 0)",
+  "preditores": [
+    "regiao",
+    "turno",
+    "dia_semana",
+    "log_valor"
+  ],
+  "definicao_preditores": {
+    "regiao": "cidade de entrega (region)",
+    "turno": "faixa da hora de entrega: madrugada 0–5h, manhã 6–11h, tarde 12–17h, noite 18–23h",
+    "dia_semana": "dia da semana da entrega (0 = segunda)",
+    "log_valor": "logaritmo natural do valor do pedido em US$"
+  },
+  "colunas_de_entrada": [
+    "date",
+    "delivery_hour",
+    "region",
+    "order_amount"
+  ],
+  "regioes_conhecidas": [
+    "Altamonte Springs",
+    "Apopka",
+    "Clermont",
+    "Kissimmee",
+    "Orlando",
+    "Sanford",
+    "Winter Park"
+  ],
+  "periodo_treino": [
+    "2023-01-01",
+    "2023-08-31"
+  ],
+  "periodo_teste": [
+    "2023-09-01",
+    "2023-12-31"
+  ],
+  "pedidos_treino": 6642,
+  "pedidos_teste": 3358,
+  "taxa_falta_treino": 0.1529659741041855,
+  "taxa_falta_teste": 0.14472900536033353,
+  "limiar_alto_risco": 0.16224188790560473,
+  "regra_limiar": "percentil 90 das probabilidades previstas no treino",
+  "metricas_teste": {
+    "AUC": 0.5690969714685282,
+    "AUC_IC95_inf": 0.548786651397305,
+    "AUC_IC95_sup": 0.5920062856066692,
+    "PR_AUC": 0.21510286275957852,
+    "Brier": 0.119099055395444,
+    "ECE": 0.020198203913561613,
+    "Lift_top20": 1.5834190672153634,
+    "prevalencia_prevista": 0.1536820017929177,
+    "prevalencia_observada": 0.14472900536033353
+  },
+  "desempenho_operacional_teste": {
+    "pedidos_sinalizados": 591,
+    "parcela_sinalizada": 0.1759976176295414,
+    "precisao": 0.23857868020304568,
+    "revocacao": 0.29012345679012347
+  },
+  "usa_identificadores_pessoais": false,
+  "usa_chave_pseudonimizacao": false,
+  "requer_retreinamento_para_novos_dados": false,
+  "bibliotecas": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "semente": 42,
+  "sha256_planilha_original": "728d98e698b1059ebc35f40e8c4be3b1996bb9128089adbd1909278b415f8b41",
+  "sha256_modelo": "e59c50e66e5b79eb0777daa8a9dde4a55e7e644fc52826c9a228478e143afebd",
+  "executado_no_colab": false
+}
